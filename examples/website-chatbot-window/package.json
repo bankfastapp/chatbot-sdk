@@ -12,7 +12,7 @@
     "@openassistantgpt/assistant": "workspace:*",
     "@openassistantgpt/react": "latest",
     "@openassistantgpt/ui": "workspace:*",
-    "ai": "3.2.32",
+    "ai": "5.0.52",
     "buffer": "^6.0.3",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.1",
