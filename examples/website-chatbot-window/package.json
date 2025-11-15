@@ -12,11 +12,11 @@
     "@openassistantgpt/assistant": "workspace:*",
     "@openassistantgpt/react": "latest",
     "@openassistantgpt/ui": "workspace:*",
-    "ai": "3.2.32",
+    "ai": "5.0.52",
     "buffer": "^6.0.3",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.1",
-    "next": "14.2.5",
+    "next": "14.2.32",
     "openai": "4.69.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
@@ -31,7 +31,7 @@
     "autoprefixer": "^10.4.20",
     "eslint": "^7.32.0",
     "eslint-config-next": "14.2.3",
-    "postcss": "^8.4.47",
+    "postcss": "^8.4.48",
     "tailwindcss": "^3.4.14",
     "typescript": "5.1.3"
   }
