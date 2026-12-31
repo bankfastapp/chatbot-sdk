@@ -71,7 +71,7 @@
   },
   "peerDependencies": {
     "react": "^18 || ^19",
-    "zod": "^3.0.0"
+    "zod": "^3.25.76 || ^4.1.8"
   },
   "peerDependenciesMeta": {
     "react": {

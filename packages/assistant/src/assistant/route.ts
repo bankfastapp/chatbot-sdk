@@ -11,14 +11,7 @@ import {
   FileSearchTool,
 } from 'openai/resources/beta/assistants';
 import path from 'path';
-
-const schema = z.object({
-  threadId: z.string().or(z.null()),
-  message: z.string(),
-  clientSidePrompt: z.string().or(z.undefined()),
-  files: z.array(z.string()),
-  data: z.record(z.string()).or(z.undefined()),
-});
+import { assistantRequest } from './request-schema';
 
 export async function handleAssistant(
   basePath: string,
@@ -32,7 +25,7 @@ export async function handleAssistant(
 
   try {
     const requestBody = await req.json();
-    const data = schema.parse(requestBody);
+    const data = assistantRequest.parse(requestBody);
 
     // Create a thread if needed
     const threadId = data.threadId

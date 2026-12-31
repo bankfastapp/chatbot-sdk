@@ -7,16 +7,18 @@ const routeContextSchema = z.object({
   }),
 });
 
+type RouteParams = z.infer<typeof routeContextSchema>['params'];
+
 export async function handleFile(
   request: Request,
-  context: z.infer<typeof routeContextSchema>,
+  context: { params: RouteParams | Promise<RouteParams> },
   openai: OpenAI,
 ) {
   if (request.method !== 'GET') {
     return new Response('Method Not Allowed', { status: 405 });
   }
 
-  const { params } = routeContextSchema.parse(context);
+  const { params } = routeContextSchema.parse({ params: await context.params });
 
   return handleFileFunction(
     openai,
