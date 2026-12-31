@@ -9,11 +9,13 @@ const routeContextSchema = z.object({
   }),
 });
 
+type RouteParams = z.infer<typeof routeContextSchema>['params'];
+
 export async function GET(
   req: Request,
-  context: z.infer<typeof routeContextSchema>,
+  context: { params: Promise<RouteParams> },
 ) {
-  const { params } = routeContextSchema.parse(context);
+  const { params } = routeContextSchema.parse({ params: await context.params });
 
   const openai = new OpenAI({
     apiKey: process.env.OPENAI_API_KEY,
