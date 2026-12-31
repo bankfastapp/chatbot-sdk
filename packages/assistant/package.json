@@ -25,7 +25,7 @@
     }
   },
   "dependencies": {
-    "@ai-sdk/provider-utils": "3.0.29",
+    "@ai-sdk/provider-utils": "3.0.30",
     "@ai-sdk/ui-utils": "0.0.20",
     "@vercel/blob": "^0.25.1",
     "ai": "^3.2.24",
